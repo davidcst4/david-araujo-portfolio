@@ -3,7 +3,6 @@ import { useTheme } from "../context/theme";
 
 export function Header() {
   const { theme, toggleTheme } = useTheme();
-
   return (
     <nav className="fixed top-0 w-full z-50 backdrop-blur-md border-b border-zinc-300/60 dark:border-zinc-900/50 bg-zinc-100/90 dark:bg-zinc-950/70">
       <div className="max-w-2xl mx-auto px-6 h-14 flex items-center justify-between">
@@ -13,7 +12,9 @@ export function Header() {
         <button
           type="button"
           onClick={toggleTheme}
-          aria-label={theme === "dark" ? "Ativar tema claro" : "Ativar tema escuro"}
+          aria-label={
+            theme === "dark" ? "Ativar tema claro" : "Ativar tema escuro"
+          }
           className="p-2 flex items-center rounded-lg text-zinc-700 dark:text-zinc-400 hover:text-zinc-950 dark:hover:text-zinc-100 hover:bg-zinc-300 dark:hover:bg-zinc-800 transition-colors"
         >
           {theme === "dark" ? (
