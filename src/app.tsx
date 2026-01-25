@@ -13,7 +13,6 @@ export function App() {
         <About />
         <Experience />
         <Projects />
-        <section id="contact"></section>
         <Footer />
       </main>
       <SocialLinks />

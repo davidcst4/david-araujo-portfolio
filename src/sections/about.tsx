@@ -5,12 +5,9 @@ export function About() {
     <section id="about" className="animate-fade-in space-y-8">
       <div className="flex flex-col sm:flex-row gap-8 items-start sm:items-center">
         <div className="relative group">
-          <div className="w-20 h-20 sm:w-24 sm:h-24 rounded-full overflow-hidden border border-zinc-300 dark:border-zinc-800 group-hover:border-zinc-500 dark:group-hover:border-zinc-600 transition-colors bg-zinc-200 dark:bg-zinc-900">
+          <div className="w-24 h-24 sm:w-24 sm:h-24 rounded-full overflow-hidden border border-zinc-300 dark:border-zinc-800 group-hover:border-zinc-500 dark:group-hover:border-zinc-600 transition-colors bg-zinc-200 dark:bg-zinc-900">
             <div className="w-full h-full bg-linear-to-tr from-zinc-400 to-zinc-200 dark:from-zinc-700 dark:to-zinc-900 flex items-center justify-center text-zinc-500">
-              <img
-                src="https://github.com/davidcst4.png"
-                alt="David Araujo"
-              />
+              <img src="https://github.com/davidcst4.png" alt="David Araujo" />
             </div>
           </div>
           <div className="absolute -bottom-1 -right-1 bg-zinc-100 dark:bg-zinc-950 rounded-full p-1 border border-zinc-300 dark:border-zinc-800">
@@ -26,7 +23,10 @@ export function About() {
           <span className="font-medium text-zinc-950 dark:text-zinc-100">
             Full Stack Developer
           </span>{" "}
-          & <span className="font-medium text-zinc-950 dark:text-zinc-100">Help Desk IT</span>{" "}
+          &{" "}
+          <span className="font-medium text-zinc-950 dark:text-zinc-100">
+            Help Desk IT
+          </span>{" "}
           focused on building intuitive and accessible user interfaces. Crafting
           minimalist and modern interfaces with a focus on user experience.
         </p>
@@ -45,7 +45,7 @@ export function About() {
             >
               {tag}
             </span>
-          )
+          ),
         )}
       </div>
     </section>
