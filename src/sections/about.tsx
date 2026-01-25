@@ -1,6 +1,8 @@
 import { Icon } from "@iconify-icon/react";
 
 export function About() {
+  const tags = ["React", "TypeScript", "TailwindCSS", "Node.js", "Python"];
+
   return (
     <section id="about" className="animate-fade-in space-y-8">
       <div className="flex flex-col sm:flex-row gap-8 items-start sm:items-center">
@@ -37,16 +39,14 @@ export function About() {
       </div>
 
       <div className="flex flex-wrap gap-2">
-        {["React", "TypeScript", "TailwindCSS", "Node.js", "Python"].map(
-          (tag) => (
-            <span
-              key={tag}
-              className="px-3 py-1 rounded-full border border-zinc-300 dark:border-zinc-800 bg-zinc-300/40 dark:bg-zinc-900/50 text-xs text-zinc-800 dark:text-zinc-300"
-            >
-              {tag}
-            </span>
-          ),
-        )}
+        {tags.map((tag) => (
+          <span
+            key={tag}
+            className="px-3 py-1 rounded-full border border-zinc-300 dark:border-zinc-800 bg-zinc-300/40 dark:bg-zinc-900/50 text-xs text-zinc-800 dark:text-zinc-300"
+          >
+            {tag}
+          </span>
+        ))}
       </div>
     </section>
   );

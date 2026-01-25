@@ -13,7 +13,7 @@ export function Header() {
           type="button"
           onClick={toggleTheme}
           aria-label={
-            theme === "dark" ? "Ativar tema claro" : "Ativar tema escuro"
+            theme === "dark" ? "Enable light mode" : "Enable dark mode"
           }
           className="p-2 flex items-center rounded-lg text-zinc-700 dark:text-zinc-400 hover:text-zinc-950 dark:hover:text-zinc-100 hover:bg-zinc-300 dark:hover:bg-zinc-800 transition-colors"
         >
