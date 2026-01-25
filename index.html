@@ -1,6 +1,13 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <script>
+      (function () {
+        var t = localStorage.getItem("theme");
+        if (t === "light") document.documentElement.classList.remove("dark");
+        else document.documentElement.classList.add("dark");
+      })();
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -13,7 +20,7 @@
     <title>David Araujo</title>
   </head>
   <body
-    class="font-grotesk antialiased bg-zinc-950 text-zinc-400 selection:bg-zinc-800 selection:text-zinc-100 relative"
+    class="font-grotesk antialiased bg-zinc-100 text-zinc-700 dark:bg-zinc-950 dark:text-zinc-400 selection:bg-zinc-400 selection:text-zinc-950 dark:selection:bg-zinc-800 dark:selection:text-zinc-100 relative"
   >
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
