@@ -2,6 +2,13 @@ import { Icon } from "@iconify-icon/react";
 
 export function About() {
   const tags = ["React", "TypeScript", "TailwindCSS", "Node.js", "Python"];
+  const iconTags = [
+    "devicon:react",
+    "devicon:typescript",
+    "devicon:tailwindcss",
+    "devicon:nodejs",
+    "devicon:python",
+  ];
 
   return (
     <section id="about" className="animate-fade-in space-y-8">
@@ -23,27 +30,28 @@ export function About() {
         </h1>
         <p className="text-base sm:text-lg leading-relaxed text-zinc-700 dark:text-zinc-400 font-light max-w-lg">
           <span className="font-medium text-zinc-950 dark:text-zinc-100">
-            Full Stack Developer
+            Desenvolvedor Full Stack
           </span>{" "}
           &{" "}
           <span className="font-medium text-zinc-950 dark:text-zinc-100">
-            Help Desk IT
+            Técnico em Suporte
           </span>{" "}
-          focused on building intuitive and accessible user interfaces. Crafting
-          minimalist and modern interfaces with a focus on user experience.
+          com foco em construir interfaces intuitivas e acessíveis. Criando
+          interfaces minimalistas e modernas com foco na experiência do usuário.
         </p>
         <div className="flex items-center gap-2 text-zinc-600">
           <Icon icon="solar:map-point-linear" width={14} stroke-width={1.5} />
-          <span>Brasilia, BR</span>
+          <span>Brasília, BR</span>
         </div>
       </div>
 
       <div className="flex flex-wrap gap-2">
-        {tags.map((tag) => (
+        {tags.map((tag, index) => (
           <span
             key={tag}
-            className="px-3 py-1 rounded-full border border-zinc-300 dark:border-zinc-800 bg-zinc-300/40 dark:bg-zinc-900/50 text-xs text-zinc-800 dark:text-zinc-300"
+            className="px-3 py-1 rounded-full border border-zinc-300 dark:border-zinc-800 bg-zinc-300/40 dark:bg-zinc-900/50 text-xs text-zinc-800 dark:text-zinc-300 flex items-center gap-2"
           >
+            <Icon icon={iconTags[index]} width={14} stroke-width={1.5} />
             {tag}
           </span>
         ))}

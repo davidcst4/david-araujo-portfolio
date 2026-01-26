@@ -2,18 +2,21 @@ import { Icon } from "@iconify-icon/react";
 
 interface ProjectCardProps {
   title: string;
+  link: string;
   description: string;
-  language: string;
+  language: string[];
 }
 
 export function ProjectCard({
   title,
+  link,
   description,
   language,
 }: ProjectCardProps) {
   return (
     <a
-      href=""
+      href={link}
+      target="_blank"
       className="group relative block p-5 rounded-xl border border-zinc-300 dark:border-zinc-800 bg-zinc-300/40 dark:bg-zinc-900/20 hover:bg-zinc-300/60 dark:hover:bg-zinc-900/40 hover:border-zinc-400 dark:hover:border-zinc-700 transition-all duration-300"
     >
       <div className="flex justify-between items-start mb-4">
@@ -33,10 +36,15 @@ export function ProjectCard({
       <p className="text-xs text-zinc-600 dark:text-zinc-500 leading-relaxed mb-4">
         {description}
       </p>
-      <div className="flex items-center">
-        <span className="text-[10px] uppercase tracking-wider text-zinc-600 dark:text-zinc-500">
-          {language}
-        </span>
+      <div className="flex items-center gap-2">
+        {language.map((lang, index) => (
+          <Icon
+            key={index}
+            icon={`devicon:${lang}`}
+            width="18"
+            stroke-width="1.5"
+          />
+        ))}
       </div>
     </a>
   );
