@@ -19,9 +19,6 @@ export function About() {
               <img src="https://github.com/davidcst4.png" alt="David Araujo" />
             </div>
           </div>
-          <div className="absolute -bottom-1 -right-1 bg-zinc-100 dark:bg-zinc-950 rounded-full p-1 border border-zinc-300 dark:border-zinc-800">
-            <div className="size-3 bg-red-500/80 rounded-full animate-pulse" />
-          </div>
         </div>
       </div>
       <div className="space-y-3">
