@@ -34,7 +34,8 @@ export function About() {
             Técnico em Suporte
           </span>{" "}
           com foco em construir interfaces intuitivas e acessíveis. Criando
-          interfaces minimalistas e modernas com foco na experiência do usuário.
+          ferramentas e soluções para resolver problemas e melhorar a
+          experiência do usuário.
         </p>
         <div className="flex items-center gap-2 text-zinc-600">
           <Icon icon="solar:map-point-linear" width={14} stroke-width={1.5} />
