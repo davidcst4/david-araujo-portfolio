@@ -1,6 +1,6 @@
 import { Icon } from "@iconify-icon/react";
-import { ProjectCard } from "../components/project-card";
-import { projects } from "../data/projects";
+// import { ProjectCard } from "../components/project-card";
+// import { projects } from "../data/projects";
 
 export function Projects() {
   return (
@@ -17,7 +17,7 @@ export function Projects() {
         </h2>
       </div>
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-        {projects.map((project) => (
+        {/* {projects.map((project) => (
           <ProjectCard
             key={project.title}
             title={project.title}
@@ -25,7 +25,9 @@ export function Projects() {
             description={project.description}
             language={project.language}
           />
-        ))}
+        ))} */}
+
+        <p>Em desenvolvimento...</p>
       </div>
     </section>
   );
